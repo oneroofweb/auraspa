@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Luxury Spa & Wellness</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">AURA</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars fs-3" style="color: var(--white);"></i>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why-choose-us">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="d-none d-lg-block">
+                <a href="#contact" class="btn-outline-custom">Book an Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="row">
+                <div class="col-lg-8">
+                    <span class="text-uppercase mb-3 d-block" style="letter-spacing: 3px; font-size: 0.85rem; font-weight: 500; color: var(--accent-gold);">Welcome to Aura</span>
+                    <h1 class="title-large mb-4 text-white" style="text-shadow: 0 4px 12px rgba(0,0,0,0.2);">Relax. Refresh.<br>Reconnect.</h1>
+                    <p class="mb-5" style="color: rgba(253, 251, 247, 0.9); font-size: 1.15rem; max-width: 600px; line-height: 1.8; font-weight: 300;">
+                        The most beautiful experience is to close your eyes, relax your soul, and reconnect your body and mind through our world-class wellness treatments.
+                    </p>
+                    <a href="#services" class="btn-outline-custom px-4 py-3" style="font-weight: 500;">Discover Our Treatments</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center mb-5 pb-3">
+                <h2 class="title-medium mb-3">Treatments Designed for Relaxation</h2>
+                <p style="color: var(--text-muted); max-width: 600px;" class="mx-auto">Discover our range of therapies designed to relax your body, rejuvenate your mind, and restore your inner harmony.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-solid fa-spa service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Swedish Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">A gentle, relaxing full-body massage designed to improve circulation and soothe tired muscles.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-solid fa-hands service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Deep Tissue Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">Target deep layers of muscle and fascia to release chronic tension and alleviate pain.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-solid fa-leaf service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Aromatherapy Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">Combine the power of essential oils with soothing massage techniques to balance body and mind.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-solid fa-fire service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Hot Stone Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">Smooth, heated stones are placed on specific points of the body to melt away tension and stress.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-solid fa-person-praying service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Thai Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">An ancient healing system combining acupressure, Ayurvedic principles, and assisted yoga postures.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card text-start">
+                        <i class="fa-brands fa-pagelines service-icon float-end"></i>
+                        <h3 class="mb-4" style="font-size: 1.8rem; padding-right: 50px;">Balinese Massage</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; min-height: 80px;">A traditional Indonesian therapy combining acupressure, skin rolling, and firm strokes.</p>
+                        <a href="https://wa.me/919876543210" class="text-dark text-decoration-none" style="font-weight: 500; font-size: 0.9rem;">Learn more <i class="fa-solid fa-arrow-right ms-1" style="font-size: 0.8rem;"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="rounded overflow-hidden shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=800" alt="About Spa" class="img-fluid w-100" style="aspect-ratio: 4/5; object-fit: cover;">
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1">
+                    <p class="subtitle mb-3" style="color: var(--accent-gold);">About Aura</p>
+                    <h2 class="title-medium mb-4">A Sanctuary for Your Inner Peace.</h2>
+                    <p class="mb-4" style="color: var(--text-muted); font-size: 1.05rem;">Welcome to Aura, where luxury meets tranquility. We believe that true beauty comes from within, and our mission is to provide you with a space to reconnect with your mind, body, and soul.</p>
+                    <p class="mb-4" style="color: var(--text-muted); font-size: 1.05rem;">Our expert therapists use only the finest organic products and ancient healing techniques to ensure you leave feeling completely renewed and revitalized.</p>
+                    
+                    <div class="row g-4 mt-2">
+                        <div class="col-sm-6">
+                            <h4 class="mb-1" style="font-size: 2.5rem; color: var(--accent-gold); font-family: var(--font-sans);">15+</h4>
+                            <span class="text-uppercase" style="letter-spacing: 2px; font-size: 0.8rem; font-family: var(--font-sans); color: var(--text-dark); font-weight: 600;">Years Experience</span>
+                        </div>
+                        <div class="col-sm-6">
+                            <h4 class="mb-1" style="font-size: 2.5rem; color: var(--accent-gold); font-family: var(--font-sans);">100%</h4>
+                            <span class="text-uppercase" style="letter-spacing: 2px; font-size: 0.8rem; font-family: var(--font-sans); color: var(--text-dark); font-weight: 600;">Organic Products</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#services" class="btn-outline-custom text-dark border-dark mt-5">Discover Services <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="section-padding" style="background-color: var(--bg-tertiary);">
+        <div class="container">
+            <div class="text-center mb-5 pb-3">
+                <h2 class="title-medium mb-3">Why Choose Us</h2>
+                <p style="color: var(--text-muted); max-width: 600px;" class="mx-auto">Experience wellness redefined. Here is why our clients keep coming back.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4" style="height: 80px; width: 80px; background-color: var(--bg-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                            <i class="fa-solid fa-leaf text-dark fs-2"></i>
+                        </div>
+                        <h4 class="mb-3">Organic Products</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">We strictly use 100% natural, cruelty-free, and organic products for all our treatments.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4" style="height: 80px; width: 80px; background-color: var(--bg-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                            <i class="fa-solid fa-user-doctor text-dark fs-2"></i>
+                        </div>
+                        <h4 class="mb-3">Expert Therapists</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Our team consists of certified professionals with years of specialized experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4">
+                        <div class="mb-4" style="height: 80px; width: 80px; background-color: var(--bg-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                            <i class="fa-solid fa-spa text-dark fs-2"></i>
+                        </div>
+                        <h4 class="mb-3">Peaceful Ambience</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">A tranquil environment carefully designed to help you disconnect from the world.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding text-center">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-5 pb-2 border-bottom" style="border-color: rgba(0,0,0,0.05) !important;">
+                <h2 class="title-medium mb-0 text-start">Loved by Our Guests</h2>
+                <!-- Desktop Controls (Hidden on Mobile) -->
+                <div class="d-none d-md-flex gap-3 pe-2">
+                    <button class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" style="width: 45px; height: 45px;">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" style="width: 45px; height: 45px;">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Testimonial 1 -->
+                            <div class="carousel-item active">
+                                <p class="mb-4" style="font-size: 1.2rem; font-style: italic; line-height: 1.8; color: var(--text-dark);">
+                                    "It was like a moment suspended in time. I felt so relaxed by the calming atmosphere and attentive team. The massage deeply relaxed and intensely rejuvenated me. Thank you for this magical experience."
+                                </p>
+                                <div class="mb-2 fs-5" style="color: var(--accent-gold);">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">Isabella Quinn</p>
+                            </div>
+                            <!-- Testimonial 2 -->
+                            <div class="carousel-item">
+                                <p class="mb-4" style="font-size: 1.2rem; font-style: italic; line-height: 1.8; color: var(--text-dark);">
+                                    "The best spa experience I've ever had. The staff is incredibly professional, and the organic products used during the facial left my skin glowing for days. Highly recommended!"
+                                </p>
+                                <div class="mb-2 fs-5" style="color: var(--accent-gold);">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">Sophia Martinez</p>
+                            </div>
+                            <!-- Testimonial 3 -->
+                            <div class="carousel-item">
+                                <p class="mb-4" style="font-size: 1.2rem; font-style: italic; line-height: 1.8; color: var(--text-dark);">
+                                    "A true sanctuary of peace. The hot stone massage melted away all my stress. The ambiance, the scents, and the service are simply perfection from start to finish."
+                                </p>
+                                <div class="mb-2 fs-5" style="color: var(--accent-gold);">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <p style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">James Anderson</p>
+                            </div>
+                            <!-- Testimonial 4 -->
+                            <div class="carousel-item">
+                                <p class="mb-4" style="font-size: 1.2rem; font-style: italic; line-height: 1.8; color: var(--text-dark);">
+                                    "I booked a full day wellness package and it was worth every penny. The attention to detail and personalized care makes this place stand out from the rest. I'll definitely be back."
+                                </p>
+                                <div class="mb-2 fs-5" style="color: var(--accent-gold);">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                                </div>
+                                <p style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">Emily Chen</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mobile Controls (Hidden on Desktop) -->
+            <div class="d-flex d-md-none justify-content-center gap-3 mt-4">
+                <button class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" style="width: 45px; height: 45px;">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="btn btn-outline-dark rounded-circle d-flex align-items-center justify-content-center" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" style="width: 45px; height: 45px;">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Gallery Section -->
+    <section id="gallery" class="section-padding pb-0" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="title-medium text-center mb-5">Our Environment</h2>
+            <div class="row g-4 pb-5">
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-1.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-2.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-3.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-4.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-5.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item rounded overflow-hidden">
+                        <img src="https://html.awaikenthemes.com/revoza/images/gallery-6.jpg" alt="Gallery" class="img-fluid w-100" style="aspect-ratio: 4/3; object-fit: cover;">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <h2 class="title-medium text-center mb-5">Frequently Asked Questions</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    Do I need to book an appointment in advance?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    Yes, we highly recommend booking your appointment in advance to ensure your preferred time slot and therapist are available. You can book by calling us or visiting our center.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    What should I wear for my massage?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    Please wear comfortable, loose-fitting clothing. During the massage, you will be professionally draped at all times to ensure your privacy and comfort.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    Are your therapists certified?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    Absolutely! All our therapists are highly trained, fully certified, and have years of experience in various holistic and wellness massage techniques.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    Can I choose my massage pressure?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    Yes, communication is key to a great massage. Let your therapist know your preferences, whether you prefer light, medium, or firm pressure, and they will adjust accordingly.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    Do you offer couples massage?
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    Yes, we have specially designed couples' suites where you and your partner can enjoy your treatments side-by-side in a relaxing and romantic environment.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 6 -->
+                        <div class="accordion-item mb-3 border-0 rounded shadow-sm overflow-hidden">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix" style="background-color: var(--white); color: var(--text-dark); font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600;">
+                                    What is your cancellation policy?
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="background-color: var(--white); color: var(--text-muted);">
+                                    We require at least 24 hours' notice for cancellations or rescheduling. Cancellations made within 24 hours may be subject to a cancellation fee.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NAP Section with Map -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="title-medium text-center mb-5">Find Us</h2>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5">
+                    <h3 class="mb-4" style="font-family: var(--font-serif); font-size: 2rem;">Contact Information</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 40px;">Reach out to us to book your personalized wellness journey or if you have any questions.</p>
+                    
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="text-dark rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 50px; height: 50px; background-color: var(--bg-tertiary); flex-shrink: 0;">
+                            <i class="fa-solid fa-location-dot fs-5"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1" style="font-size: 1.1rem; letter-spacing: 1px;">Our Location</h5>
+                            <p style="color: var(--text-muted);">45 Wellness Marg, Koregaon Park, Pune, Maharashtra 411001</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="text-dark rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 50px; height: 50px; background-color: var(--bg-tertiary); flex-shrink: 0;">
+                            <i class="fa-solid fa-phone fs-5"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1" style="font-size: 1.1rem; letter-spacing: 1px;">Phone Number</h5>
+                            <p style="color: var(--text-muted);">+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <div class="text-dark rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 50px; height: 50px; background-color: var(--bg-tertiary); flex-shrink: 0;">
+                            <i class="fa-solid fa-envelope fs-5"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1" style="font-size: 1.1rem; letter-spacing: 1px;">Email Address</h5>
+                            <p style="color: var(--text-muted);">info@aura.in</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="rounded overflow-hidden shadow-sm" style="height: 400px; border: 1px solid rgba(0,0,0,0.05);">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.909670077063!2d73.89645701489297!3d18.532890587402127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0f64c676759%3A0xc3cf93f9c6d5b058!2sKoregaon%20Park%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1628185012345!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" style="filter: grayscale(20%);"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section (Simplified) -->
+    <footer class="footer-section" style="padding: 50px 0 20px;">
+        <div class="container text-center">
+            <a href="#home" class="text-white text-decoration-none mb-4 d-inline-block" style="font-family: var(--font-serif); font-size: 2rem;">AURA</a>
+            <div class="mb-4">
+                <a href="#home" class="footer-link mx-3 text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">Home</a>
+                <a href="#services" class="footer-link mx-3 text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">Services</a>
+                <a href="#about" class="footer-link mx-3 text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">About</a>
+                <a href="#why-choose-us" class="footer-link mx-3 text-uppercase" style="font-size: 0.8rem; letter-spacing: 1px;">Why Us</a>
+            </div>
+            <div class="d-flex justify-content-center mb-4">
+                <a href="#" class="footer-link mx-2 fs-5"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="footer-link mx-2 fs-5"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="footer-link mx-2 fs-5"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p class="mb-0 pt-4 border-top" style="color: rgba(253, 251, 247, 0.5); font-size: 0.85rem; border-color: rgba(255,255,255,0.1) !important;">&copy; 2026 Designed and Developed by <a href="https://oneroofweb.in/" target="_blank" style="color: rgba(253, 251, 247, 0.8); text-decoration: none;">One Roof Web</a></p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-cta-container">
+        <a href="#contact" class="btn-floating location"><i class="fa-solid fa-location-dot"></i></a>
+        <a href="tel:+919876543210" class="btn-floating call"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/919876543210" target="_blank" class="btn-floating whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navbar Background on Scroll
+            const navbar = document.getElementById('mainNav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                    document.querySelector('.navbar-toggler i').style.color = 'var(--text-dark)';
+                } else {
+                    navbar.classList.remove('scrolled');
+                    document.querySelector('.navbar-toggler i').style.color = 'var(--white)';
+                }
+            });
+
+            // Scrollspy Alternative using IntersectionObserver
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '-20% 0px -70% 0px',
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => link.classList.remove('active'));
+                        const activeLink = document.querySelector(`.navbar-nav .nav-link[href="#${id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+
+            // Auto-close mobile menu on link click
+            const navCollapse = document.querySelector('.navbar-collapse');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navCollapse.classList.contains('show')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navCollapse) || new bootstrap.Collapse(navCollapse, { toggle: false });
+                        bsCollapse.hide();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

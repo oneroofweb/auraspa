@@ -1,0 +1,304 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-primary: #fdfbf7;
+  --bg-secondary: #fdf2e9;
+  --bg-tertiary: #f4eae1;
+  --text-dark: #4a3b32;
+  --text-muted: #75685f;
+  --footer-bg: #8c7768;
+  --accent-gold: #cfa878;
+  --white: #ffffff;
+  
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'Jost', sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+/* Typography Helpers */
+.title-large {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1.1;
+  font-weight: 400;
+}
+
+.title-medium {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: transparent;
+  transition: background-color 0.4s ease, padding 0.4s ease;
+  padding: 20px 0;
+}
+
+.navbar-custom.scrolled {
+  background-color: rgba(253, 251, 247, 0.98);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--white) !important;
+}
+
+.navbar-custom.scrolled .navbar-brand {
+  color: var(--text-dark) !important;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: var(--white) !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 15px;
+  transition: opacity 0.3s ease;
+}
+
+.navbar-custom.scrolled .nav-link {
+  color: var(--text-dark) !important;
+}
+
+.nav-link:hover, .nav-link.active {
+  opacity: 0.7;
+}
+
+@media (max-width: 991px) {
+  .navbar-custom .navbar-collapse {
+    background-color: rgba(30, 20, 15, 0.95);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+  }
+  .navbar-custom.scrolled .navbar-collapse {
+    background-color: var(--bg-primary);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  .navbar-custom .nav-link {
+    margin: 10px 0;
+  }
+}
+
+/* Buttons */
+.btn-outline-custom {
+  border: 1px solid var(--white);
+  color: var(--white);
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.navbar-custom.scrolled .btn-outline-custom {
+  border-color: var(--text-dark);
+  color: var(--text-dark);
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--white);
+  color: var(--text-dark);
+}
+
+.navbar-custom.scrolled .btn-outline-custom:hover {
+  background-color: var(--text-dark);
+  color: var(--bg-primary);
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 80px;
+  background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1920');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(74, 59, 50, 0.9);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: var(--white);
+}
+
+/* About Section */
+.inline-image {
+  display: inline-block;
+  width: 150px;
+  height: 60px;
+  border-radius: 40px;
+  background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=400');
+  background-size: cover;
+  background-position: center;
+  vertical-align: middle;
+  margin: 0 15px;
+}
+
+/* Services */
+.service-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.02);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.06);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  margin-bottom: 25px;
+}
+
+/* Why Choose Us */
+.why-card {
+  transition: transform 0.3s ease;
+}
+.why-card:hover {
+  transform: translateY(-5px);
+}
+.why-card h4 {
+  font-size: 1.5rem;
+}
+
+/* Gallery (Interactive) */
+.gallery-item {
+  position: relative;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  transition: transform 0.5s ease;
+}
+
+.gallery-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(74, 59, 50, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-overlay i {
+  color: var(--white);
+  font-size: 2rem;
+  transform: scale(0.5);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-item:hover .gallery-overlay i {
+  transform: scale(1);
+}
+
+/* Footer */
+.footer-section {
+  background-color: var(--footer-bg);
+  color: var(--bg-primary);
+  padding: 80px 0 30px;
+}
+
+.footer-link {
+  color: rgba(253, 251, 247, 0.7);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--bg-primary);
+}
+
+/* Floating FABs */
+.floating-cta-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 999;
+}
+
+.btn-floating {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.5rem;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.btn-floating:hover {
+  transform: scale(1.1);
+  color: var(--white);
+}
+
+.btn-floating.whatsapp { background-color: #25D366; }
+.btn-floating.call { background-color: var(--accent-gold); }
+.btn-floating.location { background-color: var(--text-dark); }
